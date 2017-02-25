@@ -27,3 +27,7 @@
 }
 
 ```
+
+### VIDEO
+path should be absolute path like
+`'/Users/user/Devices/asset/videos/test.mp4'`
